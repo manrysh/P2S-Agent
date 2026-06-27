@@ -1,0 +1,6 @@
+{
+  "name": "Pawsure AI",
+  "description": "Peace of Mind, Powered by AI. An intelligent at-home cat-sitting quality control platform with real-time tracking, verify-as-you-go sitter tools, and AI-curated daily health & emotional reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
